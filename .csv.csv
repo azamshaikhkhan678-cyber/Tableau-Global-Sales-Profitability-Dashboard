@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Region,Country,Product_Category,Product_Name,Sales,Profit,Quantity,Discount,Customer_Segment
+ORD_2001,2026-01-12,North America,United States,Technology,Laptop Pro 15,2400,600,2,0.05,Corporate
+ORD_2002,2026-01-25,Europe,Germany,Furniture,Ergonomic Chair,850,170,2,0.1,Consumer
+ORD_2003,2026-02-08,Asia Pacific,India,Office Supplies,Smart Printer,620,185,1,0,Home Office
+ORD_2004,2026-02-19,Europe,United Kingdom,Technology,Wireless Monitor,1100,275,2,0.05,Corporate
+ORD_2005,2026-03-06,North America,Canada,Furniture,Standing Desk,1350,270,1,0.1,Home Office
+ORD_2006,2026-03-21,Asia Pacific,Japan,Technology,Tablet Air,1600,440,2,0,Consumer
+ORD_2007,2026-04-04,Latin America,Brazil,Office Supplies,Conference Phone,480,95,3,0.15,Corporate
+ORD_2008,2026-04-17,Europe,France,Technology,Cloud Router,920,230,2,0.05,Consumer
+ORD_2009,2026-05-09,Asia Pacific,Australia,Furniture,Executive Table,1750,350,1,0.1,Corporate
+ORD_2010,2026-05-24,North America,United States,Office Supplies,Laser Scanner,540,160,2,0,Consumer
+ORD_2011,2026-06-11,Middle East,United Arab Emirates,Technology,Enterprise Server,3200,890,1,0.05,Corporate
+ORD_2012,2026-06-27,Asia Pacific,Singapore,Furniture,Modular Bookshelf,790,195,2,0.05,Home Office
+ORD_2013,2026-07-14,Europe,Spain,Office Supplies,Digital Whiteboard,1250,310,1,0.1,Corporate
+ORD_2014,2026-07-29,North America,Mexico,Technology,Noise-Cancel Headset,450,110,3,0.1,Consumer
+ORD_2015,2026-08-16,Asia Pacific,India,Technology,Workstation PC,2800,750,2,0.05,Corporate
